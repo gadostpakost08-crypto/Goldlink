@@ -10,10 +10,9 @@ LINKS = [
     ('CHAT', 'https://t.me/+qRjuFAsh1FM0Njdh'),
     ('CHANNEL', 't.me/golden_market_org'),
     ('PRICE', 'https://t.me/+B0IdUlJqOB9lYjFh'),
-    ('MEGA', 'https://mgmarket6.at/'),
-    ('AUTOSELL BOT', 'https://t.me/Golden_market_autosellbot'),
     ('SPAMBOT', 'https://t.me/Gold_spambot'),
     ('OPERATOR', 'https://t.me/golden_oper'),
+    ('WORK 2000$', 'https://t.me/goldenworkorg'),
 ]
 
 WELCOME = 'Добро пожаловать! Выберите нужный раздел.'
